@@ -1,0 +1,3 @@
+# Welcome to the Factoratio wiki!
+
+The goal of Factoratio is to automatically generate ratios of inputs and outputs, as well as their required assemblers based on a desired output production rate. For instance, if you were to want to make 30 green science per minute, what number of assemblers of a particular level would that require, and what would be the required ratios of assemblers for the intermediate products? Obviously this could all be (mostly) done using spreadsheets and the like, but sometimes edge cases can be tricky, and spreadsheets can be messed up fairly easily if reorganized in any way. Factoratio's goal is to abstract all of this and to streamline the process of determining inputs and outputs for various subfactories.
